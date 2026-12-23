@@ -1,0 +1,2 @@
+# Bounded verification
+Seven independent local synthetic regression tests passed in both normal and optimized Python. Test inputs are generated in the test module; no benchmark data are redistributed. The high-degree test exercises the chunked propagation path and compares all accumulated deltas to a scalar reference. This is correctness evidence only, not a timing or GPU benchmark. All selected original modules parse successfully; optional dependencies are not exercised.

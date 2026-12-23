@@ -1,0 +1,34 @@
+Christopher Bryan Evaluation-Only Source-Available License, version 1.0
+Copyright (c) 2026 Christopher Bryan
+
+This license applies only to files expressly covered in NOTICE.md and only to
+rights Christopher Bryan actually holds. It claims no rights in third-party or
+unprotectable material. No patent or trademark license is granted or implied.
+It is not an OSI-approved open-source license.
+
+1. Limited permission. Subject to these terms, you may read, download, retain a
+local copy of, and run the covered material solely for your own noncommercial
+evaluation. Keep this license and all copyright, attribution and provenance notices.
+
+2. Reserved uses. Except for rights that applicable law or an applicable hosting
+platform agreement grants independently, this license does not permit modification,
+distribution or redistribution (including modified versions), commercial or
+production use, providing a hosted service, sublicensing, model training or
+fine-tuning, or inclusion in AI training/evaluation datasets. Obtain Christopher
+Bryan's prior written permission for those uses. No other rights are granted.
+
+3. Hosting platforms and other rights. This license does not revoke or narrow
+rights independently granted under an applicable hosting platform agreement,
+including any applicable viewing, forking, platform-service or AI-use rights.
+It does not restrict rights that cannot be restricted under applicable law.
+Third-party dependencies and materials remain subject to their own licenses;
+no rights in them are granted or relicensed by this document.
+
+4. No warranty. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE MATERIAL IS PROVIDED
+"AS IS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+THE COPYRIGHT HOLDER IS NOT LIABLE FOR CLAIMS, DAMAGES OR OTHER LIABILITY
+ARISING FROM THE MATERIAL OR ITS USE.
+
+5. Permission requests. Contact the repository owner through a contact route
+they publish. Silence is not permission. Unauthorized use is not licensed.
